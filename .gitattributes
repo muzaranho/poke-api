@@ -1,1 +1,3 @@
 *.php linguist-language=PHP
+pokemon/examples/* linguist-documentation
+pokemon/documentacao.html linguist-documentation
