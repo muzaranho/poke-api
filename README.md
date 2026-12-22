@@ -1,31 +1,47 @@
-<h1>Poke API 🔎</h1>
-<p>Uma API que desenvolvi em colaboração com outros membros do meu grupo, projetada para buscar Pokémon e retornar suas informações detalhadas.</p>
+# Poke API
 
-<h1>Como usar?</h1>
-<h3>1. Configuração da Conexão com o Banco de Dados</h3>
+API REST em PHP para consultar, cadastrar, editar e excluir Pokémon, com telas de uso e documentação própria.
 
-<p>Abra o arquivo bdconnecta.php e localize a seguinte linha:</p>
+## Funcionalidades
 
-```
-$conn = mysqli_connect("localhost", "root", "", "22092");
-```
-> [!Tip]
-> <p>Primeiro campo: Substitua "localhost" pelo nome do servidor (normalmente, é localhost)</p>
-> <p>Segundo campo: Substitua "root" pelo usuário do banco de dados</p>
-> <p>Terceiro campo: Substitua a senha conforme necessário (se não houver senha, deixe em branco)</p>
-> <p>Quarto campo: Substitua "22092" pelo nome do banco de dados que você deseja usar</p>
+- Operações completas com `GET`, `POST`, `PUT` e `DELETE`
+- Filtros por nome, altura, peso, tipo, fraqueza, geração e região, que podem ser combinados
+- Ordenação crescente ou decrescente
+- Consultas parametrizadas e colunas de ordenação validadas
+- Telas para consultar, adicionar, editar e excluir
+- Documentação em HTML e PDF, com exemplos de requisição
 
-<h3>2. Configuração do Ambiente</h3>
+## Tecnologias
 
-<p>Mova todos os arquivos do projeto para um ambiente de desenvolvimento PHP que suporte interação com o banco de dados, como Laragon, XAMPP, ou outro servidor local de sua escolha.</p>
+PHP com MySQLi, MySQL, HTML, Tailwind CSS e JavaScript.
 
-<h3>3. Importando o Banco de Dados</h3>
+## Exemplos
 
-- Navegue até a pasta pokemon/db/ e verifique se o arquivo pokemon.sql está presente.
-- Acesse o phpMyAdmin (ou outro gerenciador de banco de dados).
-- Vá para a aba Importar e selecione o arquivo pokemon.sql dessa pasta.
-- Clique em "Executar" para importar as tabelas e dados no banco de dados.
+| Requisição | Resultado |
+|---|---|
+| `GET api.php?id=1` | Busca pelo número |
+| `GET api.php?nome=Pikachu` | Busca pelo nome |
+| `GET api.php?fraquezas=Terra&geracao=1` | Combina filtros |
+| `GET api.php?ordenar=nome&direcao=desc` | Ordena o resultado |
 
-<h3>4. Iniciando o Aplicativo</h3>
+Mais exemplos em [`pokemon/examples`](pokemon/examples).
 
-<p>Após configurar o banco de dados e o ambiente, o aplicativo estará pronto para ser utilizado.</p>
+## Como rodar
+
+Você precisa de um ambiente com PHP e MySQL, como o Laragon ou o XAMPP.
+
+1. Clone o repositório e copie a pasta `pokemon` para a pasta pública do servidor (`www` ou `htdocs`):
+   ```bash
+   git clone https://github.com/muzaranho/poke-api.git
+   ```
+2. Crie um banco chamado `22092` e importe `pokemon/db/pokemon.sql`.
+3. Se necessário, ajuste a conexão em `pokemon/bdconnecta.php`.
+4. Abra `http://localhost/pokemon/`.
+
+## Sobre o projeto
+
+Trabalho em grupo, desenvolvido para estudar a construção de APIs. Não tem autenticação: use apenas em ambiente local.
+
+## Autor
+
+**Gabriel Muzaranho**, desenvolvedor full stack. [Portfólio](https://muzaranho.github.io/) | [LinkedIn](https://www.linkedin.com/in/muzaranho/)
