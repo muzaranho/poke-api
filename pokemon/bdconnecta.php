@@ -6,7 +6,7 @@
         echo $json;
     }
     else {
-        $json = json_encode(['status' => 'sucess', 'message' => 'Conexão bem sucedida'], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+        $json = json_encode(['status' => 'success', 'message' => 'Conexão bem sucedida'], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
         echo $json;
     }
     date_default_timezone_set('Brazil/East');

@@ -68,7 +68,7 @@
             </form>
             <div id="message" class="message mt-4"></div>
             <div id="pokemonResult" class="mt-6">
-                <p id="pokemonLink">Direto link para resultados: <a href="#" id="apiLink" class="text-blue-400 underline">Nenhum Pokémon consultado ainda</a></p>
+                <p id="pokemonLink">Link direto para os resultados: <a href="#" id="apiLink" class="text-blue-400 underline">Nenhum Pokémon consultado ainda</a></p>
                 <div id="jsonResult" class="json-viewer mt-4">Nenhum dado JSON exibido ainda.</div>
                 <button id="downloadBtn" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded transition-colors duration-300 mt-4" style="display: none;">Baixar JSON</button>
             </div>
